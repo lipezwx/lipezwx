@@ -71,12 +71,13 @@ I like software that people actually install and use: desktop apps, dashboards a
 
 ## 🚀 Featured projects
 
-Three public projects, each with its own repository, README and documented setup.
+Four public projects, each with its own repository, README and documented setup.
 
 ### 🆕 Latest updates
 
 | Date | Project | What changed |
 | --- | --- | --- |
+| Nov 30, 2026 | **Echo** | New app: speak a concept, get a flashcard. iOS-style icon and a cleaner interface without Markdown styling |
 | Nov 26, 2026 | **CacaoX** | Renamed from ChocoIntel. Every Excel import is now archived in a local SQLite history, with a new Database tab and a redesigned dashboard |
 | Nov 26, 2026 | **CSharpProjects** | All my C# work reorganised into one showcase repo with a README per project |
 | Nov 23, 2026 | **Synvox 1.2.0** | iOS-style redesign with larger type and glass buttons; the installer is now published from CI |
@@ -114,6 +115,20 @@ Three public projects, each with its own repository, README and documented setup
       • Every import archived in a local SQLite history, with daily KPI and per-material snapshots<br>
       • Seven views, including a Database tab with a read-only SQL query box<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/echo-icon.png" width="110" alt="Echo icon"></td>
+    <td valign="top">
+      <h3>👻 <a href="https://github.com/lipezwx/Echo">Echo</a></h3>
+      <b>Say a thought out loud, get it back as a flashcard, one a day</b><br><br>
+      • Voice capture transcribed by NVIDIA Riva Parakeet, or type instead<br>
+      • Llama 3.1 on NVIDIA NIM writes the question, answer, reasoning and three self-check questions<br>
+      • One card comes back each day, plus a searchable library and an offline fallback<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/NVIDIA%20NIM-76B900?style=flat-square&logo=nvidia&logoColor=white"> <img src="https://img.shields.io/badge/Speech%20to%20text-5B78FF?style=flat-square">
     </td>
   </tr>
 </table>
