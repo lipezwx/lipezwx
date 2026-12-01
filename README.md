@@ -87,7 +87,8 @@ Four public projects, each with its own repository, README and documented setup.
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🧾 <a href="https://github.com/lipezwx/SynvoX">Synvox</a></h3>
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/synvox-icon.png" width="72" alt="Synvox icon">
+      <h3><a href="https://github.com/lipezwx/SynvoX">Synvox</a></h3>
       <b>Invoice extractor for accounts-payable teams</b><br><br>
       Drop invoice PDFs, review what was read, and export to a fixed Excel model. Reads Brazilian NF-e, CT-e, NFS-e and freight documents, including scanned ones.<br><br>
       • OCR for scans and image-only PDFs (Tesseract or a bundled offline engine)<br>
@@ -98,7 +99,8 @@ Four public projects, each with its own repository, README and documented setup.
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/OCR-5B78FF?style=flat-square"> <img src="https://img.shields.io/badge/PyInstaller-2C2D72?style=flat-square"> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
     </td>
     <td width="33%" valign="top">
-      <h3>🌧️ <a href="https://github.com/lipezwx/RainingMD">RainingMD</a></h3>
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/rainingmd-icon.png" width="72" alt="RainingMD icon">
+      <h3><a href="https://github.com/lipezwx/RainingMD">RainingMD</a></h3>
       <b>Calm Markdown editor for Windows</b><br><br>
       A quiet writing app modelled on GNOME Apostrophe, with its own two-colour palette. The window chrome and the installer are drawn in the same style as the editor.<br><br>
       • Editor, split and page preview, plus focus mode and a distraction-free window<br>
@@ -108,7 +110,8 @@ Four public projects, each with its own repository, README and documented setup.
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white"> <img src="https://img.shields.io/badge/Windows%20installer-0078D4?style=flat-square&logo=windows&logoColor=white">
     </td>
     <td width="33%" valign="top">
-      <h3>🍫 <a href="https://github.com/lipezwx/CacaoX">CacaoX</a></h3>
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/cacaox-icon.png" width="72" alt="CacaoX icon">
+      <h3><a href="https://github.com/lipezwx/CacaoX">CacaoX</a></h3>
       <b>Inventory intelligence for food and ingredient operations</b><br><br>
       Turns the daily ERP stock export into a dashboard and a transfer plan in one command. Runs on fictional sample data, so the repository is safe to share.<br><br>
       • Transfer plan from three-day demand to safety stock to strategic fill, with FEFO batch picking and trip capacity<br>
@@ -123,7 +126,7 @@ Four public projects, each with its own repository, README and documented setup.
   <tr>
     <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/echo-icon.png" width="110" alt="Echo icon"></td>
     <td valign="top">
-      <h3>👻 <a href="https://github.com/lipezwx/Echo">Echo</a></h3>
+      <h3><a href="https://github.com/lipezwx/Echo">Echo</a></h3>
       <b>Say a thought out loud, get it back as a flashcard, one a day</b><br><br>
       • Voice capture transcribed by NVIDIA Riva Parakeet, or type instead<br>
       • Llama 3.1 on NVIDIA NIM writes the question, answer, reasoning and three self-check questions<br>
@@ -134,6 +137,8 @@ Four public projects, each with its own repository, README and documented setup.
 </table>
 
 ### 💠 C# projects
+
+<img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/csharp-icon.png" width="72" alt="C# projects icon" align="left">
 
 [**CSharpProjects**](https://github.com/lipezwx/CSharpProjects) gathers the Windows Forms apps I built in the SENAI Systems Development course, where the software had to talk to real hardware.
 
