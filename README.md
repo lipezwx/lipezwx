@@ -36,6 +36,7 @@ I like software that people actually install and use: desktop apps, dashboards a
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -47,6 +48,7 @@ I like software that people actually install and use: desktop apps, dashboards a
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 ![three.js](https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -71,12 +73,13 @@ I like software that people actually install and use: desktop apps, dashboards a
 
 ## 🚀 Featured projects
 
-Four public projects, each with its own repository, README and documented setup.
+Five public projects, each with its own repository, README and documented setup.
 
 ### 🆕 Latest updates
 
 | Date | Project | What changed |
 | --- | --- | --- |
+| Dec 2, 2026 | **Mandarinni** | New app: a 3D pomodoro timer in Three.js, as a web app (installable, works offline) and a desktop app with a C++ timer core |
 | Nov 30, 2026 | **Echo** | New app: speak a concept, get a flashcard. iOS-style icon and a cleaner interface without Markdown styling |
 | Nov 26, 2026 | **CacaoX** | Renamed from ChocoIntel. Every Excel import is now archived in a local SQLite history, with a new Database tab and a redesigned dashboard |
 | Nov 26, 2026 | **CSharpProjects** | All my C# work reorganised into one showcase repo with a README per project |
@@ -132,6 +135,21 @@ Four public projects, each with its own repository, README and documented setup.
       • Llama 3.1 on NVIDIA NIM writes the question, answer, reasoning and three self-check questions<br>
       • One card comes back each day, plus a searchable library and an offline fallback<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/NVIDIA%20NIM-76B900?style=flat-square&logo=nvidia&logoColor=white"> <img src="https://img.shields.io/badge/Speech%20to%20text-5B78FF?style=flat-square">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png" width="110" alt="Mandarinni icon"></td>
+    <td valign="top">
+      <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
+      <b>A pomodoro timer built around a 3D mandarin, for the web and the desktop</b><br><br>
+      • Three.js mandarin with a glowing progress halo, huge rolling digits and frosted glass layers<br>
+      • Web app: installable and offline, ambient sound generated live, a written intention per session with a log and day streak<br>
+      • Desktop app: drift-free C++ timer core (N-API), tray countdown, mini orb mode, global shortcuts and launch at login<br><br>
+      <a href="https://github.com/lipezwx/Mandarinni"><img src="https://raw.githubusercontent.com/lipezwx/Mandarinni/main/docs/screenshots/web-timer.jpg" width="100%" alt="Mandarinni timer screenshot"></a><br><br>
+      <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white">
     </td>
   </tr>
 </table>
@@ -215,7 +233,7 @@ Three workplaces, one direction. Each apprenticeship moved me closer to where pr
 
 Sou o **Luiz Felipe**, tenho 19 anos e moro em Itapeva, MG. Comecei como Jovem Aprendiz em desenho técnico mecânico (Hutchinson) e eletromecânica (Bauducco). Hoje sou aprendiz de **Assistente de PCP na Barry Callebaut**, onde uso **SAP, Microsoft 365, Python e Power BI** para organizar o fluxo de materiais, gerir estoque e criar ferramentas de apoio à decisão.
 
-Cursando **Ciências Econômicas na USF (2026–2030)** e técnico em Desenvolvimento de Sistemas pelo SENAI. Desenvolvo projetos pessoais em Python (Synvox, RainingMD e CacaoX), além de apps em C# para IoT e automação industrial e estudo IA Generativa, nuvem e backend com Python.
+Cursando **Ciências Econômicas na USF (2026–2030)** e técnico em Desenvolvimento de Sistemas pelo SENAI. Desenvolvo projetos pessoais em Python (Synvox, RainingMD, CacaoX e Echo), o Mandarinni (timer pomodoro 3D para web e desktop, com núcleo em C++), além de apps em C# para IoT e automação industrial e estudo IA Generativa, nuvem e backend com Python.
 
 </details>
 
