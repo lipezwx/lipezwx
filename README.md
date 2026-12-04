@@ -142,7 +142,7 @@ Five public projects, each with its own repository, README and documented setup.
 
 <table>
   <tr>
-    <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png" width="110" alt="Mandarinni icon"></td>
+    <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=2" width="110" alt="Mandarinni icon"></td>
     <td valign="top">
       <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
       <b>A pomodoro timer built around a 3D mandarin, for the web and the desktop</b><br><br>
@@ -150,7 +150,6 @@ Five public projects, each with its own repository, README and documented setup.
       • Lofi radio on both versions: a random 24/7 YouTube live station with scrolling credits<br>
       • Web app: installable and offline, ambient sound generated live, a written intention per session with a log and day streak<br>
       • Desktop app: drift-free C++ timer core (N-API), tray countdown, mini orb mode, global shortcuts and launch at login<br><br>
-      <a href="https://github.com/lipezwx/Mandarinni"><img src="https://raw.githubusercontent.com/lipezwx/Mandarinni/main/docs/screenshots/web-timer.jpg" width="100%" alt="Mandarinni timer screenshot"></a><br><br>
       <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white">
     </td>
   </tr>
