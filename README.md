@@ -142,7 +142,7 @@ Five public projects, each with its own repository, README and documented setup.
 
 <table>
   <tr>
-    <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=2" width="110" alt="Mandarinni icon"></td>
+    <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=3" width="110" alt="Mandarinni icon"></td>
     <td valign="top">
       <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
       <b>A pomodoro timer built around a 3D mandarin, for the web and the desktop</b><br><br>
