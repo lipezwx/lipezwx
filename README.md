@@ -79,6 +79,7 @@ Five public projects, each with its own repository, README and documented setup.
 
 | Date | Project | What changed |
 | --- | --- | --- |
+| Dec 4, 2026 | **Mandarinni 2.2** | Lofi radio from YouTube live streams, an iOS-style icon, Fraunces and Outfit type, and a redesigned durations panel |
 | Dec 2, 2026 | **Mandarinni** | New app: a 3D pomodoro timer in Three.js, as a web app (installable, works offline) and a desktop app with a C++ timer core |
 | Nov 30, 2026 | **Echo** | New app: speak a concept, get a flashcard. iOS-style icon and a cleaner interface without Markdown styling |
 | Nov 26, 2026 | **CacaoX** | Renamed from ChocoIntel. Every Excel import is now archived in a local SQLite history, with a new Database tab and a redesigned dashboard |
@@ -146,6 +147,7 @@ Five public projects, each with its own repository, README and documented setup.
       <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
       <b>A pomodoro timer built around a 3D mandarin, for the web and the desktop</b><br><br>
       • Three.js mandarin with a glowing progress halo, huge rolling digits and frosted glass layers<br>
+      • Lofi radio on both versions: a random 24/7 YouTube live station with scrolling credits<br>
       • Web app: installable and offline, ambient sound generated live, a written intention per session with a log and day streak<br>
       • Desktop app: drift-free C++ timer core (N-API), tray countdown, mini orb mode, global shortcuts and launch at login<br><br>
       <a href="https://github.com/lipezwx/Mandarinni"><img src="https://raw.githubusercontent.com/lipezwx/Mandarinni/main/docs/screenshots/web-timer.jpg" width="100%" alt="Mandarinni timer screenshot"></a><br><br>
