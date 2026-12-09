@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/banner.svg?v=cacaox" alt="Luiz Felipe S. Fernando — Python, data and automation developer" width="100%">
+<img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/banner.svg?v=dec26" alt="Luiz Felipe S. Fernando — Python, data and automation developer" width="100%">
 
 <br>
 
@@ -95,7 +95,7 @@ Seven public projects, each with its own repository, README and documented setup
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/echo-icon.png?v=ghost" width="72" alt="Echo icon">
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/echo-ghost-icon.png?v=1" width="72" alt="Echo icon">
       <h3><a href="https://github.com/lipezwx/Echo">Echo</a></h3>
       <b>Say something out loud, get it back as a flashcard, one a day</b><br><br>
       • An AI agent listens: one card per topic you mention, or it finds, opens or deletes cards for you<br>
@@ -225,8 +225,8 @@ Three workplaces, one direction. Each apprenticeship moved me closer to where pr
 
 <div align="center">
 
-<img height="170" alt="Luiz Felipe's GitHub stats" src="./profile/stats.svg" />
-<img height="170" alt="Most used languages" src="./profile/top-langs.svg" />
+<img height="170" alt="Luiz Felipe's GitHub stats" src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/profile/stats.svg" />
+<img height="170" alt="Most used languages" src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/profile/top-langs.svg" />
 
 <sub>Generated daily by a GitHub Action in this repository.</sub>
 
