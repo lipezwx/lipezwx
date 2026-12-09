@@ -23,7 +23,7 @@ I like software that people actually install and use: desktop apps, dashboards a
 
 - 🏭 **Now:** PCP (production planning and control) assistant apprentice at **Barry Callebaut**
 - 🎓 **Studying:** Bachelor's in Economics at **Universidade São Francisco** (2026–2030)
-- 🤖 **Going deeper in:** Generative AI, Python AI backends and document data extraction
+- 🤖 **Going deeper in:** Generative AI, on-device models, Python AI backends and document data extraction
 - 🌱 **Learning:** cloud fundamentals, SQL and DAX, and better software engineering habits
 - 🗣️ **Languages:** Portuguese (native), English (intermediate)
 
@@ -37,6 +37,7 @@ I like software that people actually install and use: desktop apps, dashboards a
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -44,6 +45,7 @@ I like software that people actually install and use: desktop apps, dashboards a
 **Libraries, frameworks and tooling**
 
 ![Qt](https://img.shields.io/badge/PySide6%20%2F%20Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
 ![.NET Framework](https://img.shields.io/badge/.NET%20WinForms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
@@ -52,7 +54,9 @@ I like software that people actually install and use: desktop apps, dashboards a
 ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 **Data and business tools**
 
@@ -65,7 +69,8 @@ I like software that people actually install and use: desktop apps, dashboards a
 **Focus areas**
 
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-5B78FF?style=for-the-badge)
-![OCR](https://img.shields.io/badge/OCR%20%26%20Document%20Extraction-5B78FF?style=for-the-badge)
+![On-device AI](https://img.shields.io/badge/On--device%20AI-5B78FF?style=for-the-badge)
+![Document extraction](https://img.shields.io/badge/AI%20%26%20OCR%20Document%20Extraction-5B78FF?style=for-the-badge)
 ![Automation](https://img.shields.io/badge/Automation-5B78FF?style=for-the-badge)
 ![Inventory Analytics](https://img.shields.io/badge/Inventory%20Analytics-5B78FF?style=for-the-badge)
 
@@ -73,84 +78,84 @@ I like software that people actually install and use: desktop apps, dashboards a
 
 ## 🚀 Featured projects
 
-Five public projects, each with its own repository, README and documented setup.
+Seven public projects, each with its own repository, README and documented setup. Most ship real installers for Windows, macOS and Linux.
 
 ### 🆕 Latest updates
 
 | Date | Project | What changed |
 | --- | --- | --- |
-| Dec 4, 2026 | **Mandarinni 2.2** | Lofi radio from YouTube live streams, an iOS-style icon, Fraunces and Outfit type, and a redesigned durations panel |
-| Dec 2, 2026 | **Mandarinni** | New app: a 3D pomodoro timer in Three.js, as a web app (installable, works offline) and a desktop app with a C++ timer core |
-| Nov 30, 2026 | **Echo** | New app: speak a concept, get a flashcard. iOS-style icon and a cleaner interface without Markdown styling |
-| Nov 26, 2026 | **CacaoX** | Renamed from ChocoIntel. Every Excel import is now archived in a local SQLite history, with a new Database tab and a redesigned dashboard |
-| Nov 26, 2026 | **CSharpProjects** | All my C# work reorganised into one showcase repo with a README per project |
-| Nov 23, 2026 | **Synvox 1.2.0** | iOS-style redesign with larger type and glass buttons; the installer is now published from CI |
-| Nov 19, 2026 | **RainingMD** | New logo and icon, PDF export and a one-click installer |
-
+| Dec 8, 2026 | **Echo for iPhone** | New native SwiftUI app: tap-to-flip daily card, a Home Screen widget with a streak, and decks you deal like playing cards |
+| Dec 8, 2026 | **Echo** | Built-in offline AI (Qwen3 1.7B), optional Claude, ChatGPT or Gemini keys, and a welcome setup for language and study mode |
+| Dec 7, 2026 | **Synvox 1.6.0** | A daily "Today" brief with safe-to-spend per day, a category ring, smart categories and installers for Windows, macOS and Linux |
+| Dec 6, 2026 | **Mandarinni 2.7** | VGM button that plays chill video game music mixes from my YouTube channel, and the web app is live on Vercel |
+| Dec 6, 2026 | **RainingMD 1.1.0** | Now on macOS and Linux too, with an installer for each system and a handwritten welcome screen |
+| Dec 6, 2026 | **Squirdle** | Tidepool redesign, Pokémon-only guesses from Kanto to Galar, and a layout that fits any phone |
+| Dec 4, 2026 | **Synvox 1.5.0** | Handwritten welcome over animated waves, and bills and income typed by hand in Personal finance |
 
 <table>
   <tr>
     <td width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/echo-icon.png?v=ghost" width="72" alt="Echo icon">
+      <h3><a href="https://github.com/lipezwx/Echo">Echo</a></h3>
+      <b>Say something out loud, get it back as a flashcard, one a day</b><br><br>
+      • An AI agent listens: one card per topic you mention, or it finds, opens or deletes cards for you<br>
+      • Offline voice (Whisper) and a built-in offline AI (Qwen3 1.7B); Ollama, LM Studio, NVIDIA, Claude, ChatGPT or Gemini optional<br>
+      • Cards grouped into decks with living ghost mascots, in English, Portuguese or Spanish<br>
+      • Installers for Windows, macOS and Linux, plus a native iPhone app with a Home Screen widget<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"> <img src="https://img.shields.io/badge/Whisper-0A0A0A?style=flat-square"> <img src="https://img.shields.io/badge/Qwen3-615CED?style=flat-square">
+    </td>
+    <td width="33%" valign="top">
       <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/synvox-icon.png" width="72" alt="Synvox icon">
       <h3><a href="https://github.com/lipezwx/SynvoX">Synvox</a></h3>
-      <b>Invoice extractor for accounts-payable teams</b><br><br>
-      Drop invoice PDFs, review what was read, and export to a fixed Excel model. Reads Brazilian NF-e, CT-e, NFS-e and freight documents, including scanned ones.<br><br>
-      • OCR for scans and image-only PDFs (Tesseract or a bundled offline engine)<br>
-      • Validates the 44-digit access key with its mod-11 check digit and repairs a single misread digit<br>
-      • Editable review table flags empty required cells and appends to an existing XLSX<br>
-      • New in 1.2.0: iOS-style interface with larger type and glass buttons<br>
-      • Windows installer published from CI, tested with pytest<br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/OCR-5B78FF?style=flat-square"> <img src="https://img.shields.io/badge/PyInstaller-2C2D72?style=flat-square"> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
+      <b>Invoice reader and finance manager for companies and households</b><br><br>
+      • A vision AI reads invoice PDFs and scans (NVIDIA NIM, OpenRouter or offline Ollama), with OCR as a fallback<br>
+      • Company or Personal books in local SQLite: bills from scanned invoices, income, balance and a month-end forecast<br>
+      • "Today" brief with safe-to-spend per day, a category ring and smart categories for Brazilian bills<br>
+      • Reads NF-e, CT-e and NFS-e, validates the 44-digit access key, exports to the <i>Contas a Pagar</i> XLSX model<br>
+      • Installers for all three systems, built and self-tested in CI<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Vision%20AI-76B900?style=flat-square&logo=nvidia&logoColor=white"> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
     </td>
+    <td width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=3" width="72" alt="Mandarinni icon">
+      <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
+      <b>A pomodoro timer with a living 3D mandarin, for the web and the desktop</b><br><br>
+      • Three.js mascot that follows your cursor, stretches like jelly when you grab it and nods to the music<br>
+      • Lofi radio and a VGM button with chill video game music mixes, with scrolling credits<br>
+      • <a href="https://mandarinni.vercel.app/">Web app on Vercel</a>: installable and offline, a written intention per session, day streak<br>
+      • Desktop app: drift-free C++ timer core (N-API), tray countdown, mini orb, global shortcuts<br><br>
+      <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+    </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/rainingmd-icon.png" width="72" alt="RainingMD icon">
       <h3><a href="https://github.com/lipezwx/RainingMD">RainingMD</a></h3>
-      <b>Calm Markdown editor for Windows</b><br><br>
-      A quiet writing app modelled on GNOME Apostrophe, with its own two-colour palette. The window chrome and the installer are drawn in the same style as the editor.<br><br>
-      • Editor, split and page preview, plus focus mode and a distraction-free window<br>
-      • Full keyboard shortcuts for formatting, find, text size and light or dark<br>
-      • Export to PDF<br>
-      • One-click branded setup that installs per user without an admin prompt<br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white"> <img src="https://img.shields.io/badge/Windows%20installer-0078D4?style=flat-square&logo=windows&logoColor=white">
+      <b>A calm Markdown editor for Windows, macOS and Linux</b><br><br>
+      • One quiet column, with split or page preview, focus mode and a distraction-free window<br>
+      • Export to styled HTML or PDF; full keyboard shortcuts<br>
+      • Handwritten welcome and a warm cream-on-ink palette, light or dark<br>
+      • Installers for every system (.exe, .dmg, .deb, .tar.gz), no admin rights needed, and a <a href="https://raining-comp.vercel.app/">product site</a><br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white"> <img src="https://img.shields.io/badge/Cross--platform-5B78FF?style=flat-square">
+    </td>
+    <td width="33%" valign="top">
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/squirdle-icon.png" width="72" alt="Squirdle icon">
+      <h3><a href="https://github.com/lipezwx/Squirdle">Squirdle</a></h3>
+      <b>A Wordle-style game where every answer is a Pokémon</b><br><br>
+      • Daily challenge and unlimited mode, with stats, streaks and shareable results<br>
+      • Pokémon-only guesses from Kanto to Galar, with "did you mean" suggestions<br>
+      • Tidepool look and a board that resizes to fit any phone; installable to the home screen<br>
+      • One self-contained file: vanilla JavaScript, no build step<br><br>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
     </td>
     <td width="33%" valign="top">
       <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/cacaox-icon.png" width="72" alt="CacaoX icon">
       <h3><a href="https://github.com/lipezwx/CacaoX">CacaoX</a></h3>
       <b>Inventory intelligence for food and ingredient operations</b><br><br>
-      Turns the daily ERP stock export into a dashboard and a transfer plan in one command. Runs on fictional sample data, so the repository is safe to share.<br><br>
-      • Transfer plan from three-day demand to safety stock to strategic fill, with FEFO batch picking and trip capacity<br>
-      • Every import archived in a local SQLite history, with daily KPI and per-material snapshots<br>
-      • Seven views, including a Database tab with a read-only SQL query box<br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white">
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/echo-icon.png" width="110" alt="Echo icon"></td>
-    <td valign="top">
-      <h3><a href="https://github.com/lipezwx/Echo">Echo</a></h3>
-      <b>Say a thought out loud, get it back as a flashcard, one a day</b><br><br>
-      • Voice capture transcribed by NVIDIA Riva Parakeet, or type instead<br>
-      • Llama 3.1 on NVIDIA NIM writes the question, answer, reasoning and three self-check questions<br>
-      • One card comes back each day, plus a searchable library and an offline fallback<br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/NVIDIA%20NIM-76B900?style=flat-square&logo=nvidia&logoColor=white"> <img src="https://img.shields.io/badge/Speech%20to%20text-5B78FF?style=flat-square">
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="120" valign="top"><img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=3" width="110" alt="Mandarinni icon"></td>
-    <td valign="top">
-      <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
-      <b>A pomodoro timer built around a 3D mandarin, for the web and the desktop</b><br><br>
-      • Three.js mandarin with a glowing progress halo, huge rolling digits and frosted glass layers<br>
-      • Lofi radio on both versions: a random 24/7 YouTube live station with scrolling credits<br>
-      • Web app: installable and offline, ambient sound generated live, a written intention per session with a log and day streak<br>
-      • Desktop app: drift-free C++ timer core (N-API), tray countdown, mini orb mode, global shortcuts and launch at login<br><br>
-      <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white">
+      • Turns the daily ERP stock export into a dashboard and a transfer plan in one command<br>
+      • Plan from three-day demand to safety stock to strategic fill, with FEFO batch picking and trip capacity<br>
+      • Every import archived in a local SQLite history, with a Database tab and a read-only SQL box<br>
+      • Runs on fictional sample data, so the repository is safe to share<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"> <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white">
     </td>
   </tr>
 </table>
@@ -159,13 +164,13 @@ Five public projects, each with its own repository, README and documented setup.
 
 <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/csharp-icon.png" width="72" alt="C# projects icon" align="left">
 
-[**CSharpProjects**](https://github.com/lipezwx/CSharpProjects) gathers the Windows Forms apps I built in the SENAI Systems Development course, where the software had to talk to real hardware.
+[**CSharpLab**](https://github.com/lipezwx/CSharpLab) gathers the Windows Forms apps I built in the SENAI Systems Development course, where the software had to talk to real hardware.
 
 | Area | Projects |
 | --- | --- |
-| 🔌 IoT and industrial control | [PLC Modbus Panel](https://github.com/lipezwx/CSharpProjects/tree/main/iot/plc-modbus-panel) · [PIC Serial LED Control](https://github.com/lipezwx/CSharpProjects/tree/main/iot/pic-serial-led-control) · [Arduino Serial + Login](https://github.com/lipezwx/CSharpProjects/tree/main/iot/arduino-serial-login) · [Microcontroller User Admin](https://github.com/lipezwx/CSharpProjects/tree/main/iot/microcontroller-user-admin) |
-| 🌐 Networking | [MQTT Chat](https://github.com/lipezwx/CSharpProjects/tree/main/networking/mqtt-chat) · [Product Register Client](https://github.com/lipezwx/CSharpProjects/tree/main/networking/product-register-client) |
-| ⏱️ Desktop | [Pomodoro Timer](https://github.com/lipezwx/CSharpProjects/tree/main/desktop/pomodoro-timer) |
+| 🔌 IoT and industrial control | [PLC Modbus Panel](https://github.com/lipezwx/CSharpLab/tree/main/iot/plc-modbus-panel) · [PIC Serial LED Control](https://github.com/lipezwx/CSharpLab/tree/main/iot/pic-serial-led-control) · [Arduino Serial + Login](https://github.com/lipezwx/CSharpLab/tree/main/iot/arduino-serial-login) · [Microcontroller User Admin](https://github.com/lipezwx/CSharpLab/tree/main/iot/microcontroller-user-admin) · [Serial Port Starter](https://github.com/lipezwx/CSharpLab/tree/main/iot/serial-port-starter) |
+| 🌐 Networking | [MQTT Chat](https://github.com/lipezwx/CSharpLab/tree/main/networking/mqtt-chat) · [Product Register Client](https://github.com/lipezwx/CSharpLab/tree/main/networking/product-register-client) |
+| ⏱️ Desktop | [Pomodoro Timer](https://github.com/lipezwx/CSharpLab/tree/main/desktop/pomodoro-timer) |
 
 ---
 
@@ -211,7 +216,7 @@ Three workplaces, one direction. Each apprenticeship moved me closer to where pr
 | Technical drawing | Power BI and DAX | Python (intermediate), C# | Leadership |
 | Electromechanics | Power Query | PySide6 desktop apps | Collaboration and communication |
 | Industrial management | Excel and SAP | OCR and document extraction | Problem solving |
-| Stock management | KPI design | Windows installers | Project management |
+| Stock management | KPI design | Installers for Windows, macOS and Linux | Project management |
 | Production planning | Inventory analytics | Git and prototyping | User-focused usability and efficiency |
 
 ---
@@ -220,8 +225,10 @@ Three workplaces, one direction. Each apprenticeship moved me closer to where pr
 
 <div align="center">
 
-<img height="170" alt="Luiz Felipe's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=lipezwx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1c1c1e&title_color=5b78ff&icon_color=5b78ff" />
-<img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lipezwx&layout=compact&theme=tokyonight&hide_border=true&bg_color=1c1c1e&title_color=5b78ff" />
+<img height="170" alt="Luiz Felipe's GitHub stats" src="./profile/stats.svg" />
+<img height="170" alt="Most used languages" src="./profile/top-langs.svg" />
+
+<sub>Generated daily by a GitHub Action in this repository.</sub>
 
 </div>
 
@@ -234,7 +241,7 @@ Three workplaces, one direction. Each apprenticeship moved me closer to where pr
 
 Sou o **Luiz Felipe**, tenho 19 anos e moro em Itapeva, MG. Comecei como Jovem Aprendiz em desenho técnico mecânico (Hutchinson) e eletromecânica (Bauducco). Hoje sou aprendiz de **Assistente de PCP na Barry Callebaut**, onde uso **SAP, Microsoft 365, Python e Power BI** para organizar o fluxo de materiais, gerir estoque e criar ferramentas de apoio à decisão.
 
-Cursando **Ciências Econômicas na USF (2026–2030)** e técnico em Desenvolvimento de Sistemas pelo SENAI. Desenvolvo projetos pessoais em Python (Synvox, RainingMD, CacaoX e Echo), o Mandarinni (timer pomodoro 3D para web e desktop, com núcleo em C++), além de apps em C# para IoT e automação industrial e estudo IA Generativa, nuvem e backend com Python.
+Cursando **Ciências Econômicas na USF (2026–2030)** e técnico em Desenvolvimento de Sistemas pelo SENAI. Desenvolvo projetos pessoais com instaladores para Windows, macOS e Linux: o Echo (flashcards por voz com IA offline, também com app nativo para iPhone), o Synvox (leitor de notas fiscais com IA e gestor financeiro para empresa ou pessoa física), o RainingMD (editor Markdown), o Mandarinni (timer pomodoro 3D para web e desktop, com núcleo em C++), o CacaoX (inteligência de estoque) e o Squirdle (jogo estilo Wordle com nomes de Pokémon), além de apps em C# para IoT e automação industrial. Estudo IA Generativa, nuvem e backend com Python.
 
 </details>
 
