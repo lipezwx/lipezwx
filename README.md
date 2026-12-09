@@ -84,6 +84,7 @@ Seven public projects, each with its own repository, README and documented setup
 
 | Date | Project | What changed |
 | --- | --- | --- |
+| Dec 9, 2026 | **Mandarinni 2.7.2** | New app icon: the mandarin as a 1930s rubber-hose cartoon character, on the app, the tray and the web app |
 | Dec 8, 2026 | **Echo for iPhone** | New native SwiftUI app: tap-to-flip daily card, a Home Screen widget with a streak, and decks you deal like playing cards |
 | Dec 8, 2026 | **Echo** | Built-in offline AI (Qwen3 1.7B), optional Claude, ChatGPT or Gemini keys, and a welcome setup for language and study mode |
 | Dec 7, 2026 | **Synvox 1.6.0** | A daily "Today" brief with safe-to-spend per day, a category ring, smart categories and installers for Windows, macOS and Linux |
@@ -116,7 +117,7 @@ Seven public projects, each with its own repository, README and documented setup
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Vision%20AI-76B900?style=flat-square&logo=nvidia&logoColor=white"> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
     </td>
     <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=3" width="72" alt="Mandarinni icon">
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=4" width="72" alt="Mandarinni icon">
       <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
       <b>A pomodoro timer with a living 3D mandarin, for the web and the desktop</b><br><br>
       • Three.js mascot that follows your cursor, stretches like jelly when you grab it and nods to the music<br>

@@ -91,15 +91,12 @@
         <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="3.6s" repeatCount="indefinite"/>
         <circle r="30" fill="#1c1c1e" stroke="#d6d6d9" stroke-opacity=".85" stroke-width="1.6"/>
         <path d="M-1 -30 C2 -38 10 -42 18 -40 C14 -33 7 -30 -1 -30 Z" fill="#d6d6d9" fill-opacity=".85"/>
-        <circle cx="-10" cy="-3" r="2.4" fill="#f2f2f3"/><circle cx="10" cy="-3" r="2.4" fill="#f2f2f3"/>
-        <path d="M-6 7 Q0 12 6 7" fill="none" stroke="#f2f2f3" stroke-width="1.6" stroke-linecap="round"/>
-        <path d="M-33 -4 C-33 -40 33 -40 33 -4" fill="none" stroke="#a8a8ad" stroke-width="1.6"/>
-        <rect x="-38" y="-8" width="8" height="13" rx="3" fill="#a8a8ad"/><rect x="30" y="-8" width="8" height="13" rx="3" fill="#a8a8ad"/>
+        <g transform="translate(0.5 1) scale(0.0491) translate(-588 -520)"><path d="M268,330 C265,270 340,255 390,295 C450,345 495,420 505,500 C510,545 505,575 520,590 C535,605 565,615 562,628 C555,640 530,615 500,605 C460,592 420,598 385,612 C355,625 340,650 325,648 C310,645 345,610 352,580 C360,545 345,500 340,475 C335,455 360,440 378,432 C390,425 380,412 355,408 C320,400 300,395 290,380 C275,360 268,345 268,330 Z" fill="#f2f2f3"/><path d="M715,300 C712,245 790,228 845,268 C905,315 945,390 955,470 C960,510 958,540 972,560 C985,575 1015,585 1010,597 C1003,608 985,585 955,575 C915,562 870,565 835,578 C805,590 790,620 776,615 C765,610 795,585 800,560 C808,520 796,470 795,445 C795,420 815,405 828,398 C838,390 828,380 805,378 C770,374 745,362 732,345 C720,328 715,315 715,300 Z" fill="#f2f2f3"/><g fill="none" stroke="#f2f2f3" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"><path d="M172,326 C160,240 200,150 275,143 C352,136 422,196 468,276"/><path d="M624,298 C610,228 642,112 712,108 C782,104 862,152 914,242"/><path d="M654,612 C702,598 746,616 749,660 C751,700 712,722 642,726"/><path d="M388,786 C424,868 522,928 640,931 C760,934 858,878 904,772"/><path d="M330,802 Q368,798 388,786 Q392,756 406,736"/><path d="M958,752 Q926,748 904,772 Q896,742 872,720"/></g></g>
       </g>
     </g>
     <text x="70" y="140" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="11" fill="#cfcfd3" fill-opacity=".8">25:00</text>
     <text x="70" y="170" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#f2f2f3">MANDARINNI</text>
-    <text x="70" y="187" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="11" font-style="italic" fill="#8d8d92">3D pomodoro</text>
+    <text x="70" y="187" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="11" font-style="italic" fill="#8d8d92">Cartoon pomodoro</text>
   </g>
   <g transform="translate(1002,60)">
     <rect width="140" height="200" rx="10" fill="#141415" stroke="#ffffff" stroke-opacity=".16"/>
