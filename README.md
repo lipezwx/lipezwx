@@ -84,6 +84,7 @@ Seven public projects, each with its own repository, README and documented setup
 
 | Date | Project | What changed |
 | --- | --- | --- |
+| Dec 10, 2026 | **Mandarinni 3.0** | Bigger, more expressive 3D mandarin with new reactions (petting, boops, grumpy, yawns), clearer contrast and a new README with a banner |
 | Dec 9, 2026 | **Mandarinni 2.7.2** | New app icon: the mandarin as a 1930s rubber-hose cartoon character, on the app, the tray and the web app |
 | Dec 8, 2026 | **Echo for iPhone** | New native SwiftUI app: tap-to-flip daily card, a Home Screen widget with a streak, and decks you deal like playing cards |
 | Dec 8, 2026 | **Echo** | Built-in offline AI (Qwen3 1.7B), optional Claude, ChatGPT or Gemini keys, and a welcome setup for language and study mode |
@@ -119,10 +120,10 @@ Seven public projects, each with its own repository, README and documented setup
     <td width="33%" valign="top">
       <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=4" width="72" alt="Mandarinni icon">
       <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
-      <b>A pomodoro timer with a living 3D mandarin, for the web and the desktop</b><br><br>
-      • Three.js mascot that follows your cursor, stretches like jelly when you grab it and nods to the music<br>
+      <b>A free pomodoro timer with a 3D buddy that keeps you company, for the web and the desktop</b><br><br>
+      • Glossy 3D mandarin with a 1930s cartoon face that reacts to everything you do: hover, pet, boop, stretch, focus and breaks<br>
       • Lofi radio and a VGM button with chill video game music mixes, with scrolling credits<br>
-      • <a href="https://mandarinni.vercel.app/">Web app on Vercel</a>: installable and offline, a written intention per session, day streak<br>
+      • <a href="https://mandarinni.vercel.app/">Web app on Vercel</a>: no sign-up, installable and offline, a written intention per session<br>
       • Desktop app: drift-free C++ timer core (N-API), tray countdown, mini orb, global shortcuts<br><br>
       <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
     </td>
