@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/banner-2026-12.svg" alt="Luiz Felipe S. Fernando — Python, data and automation developer" width="100%">
+<img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/banner-2026-12b.svg" alt="Luiz Felipe S. Fernando: from the drawing board to production data. Echo, Synvox, Mandarinni, RainingMD, Squirdle and CacaoX" width="100%">
 
 <br>
 
@@ -84,25 +84,24 @@ Seven public projects, each with its own repository, README and documented setup
 
 | Date | Project | What changed |
 | --- | --- | --- |
-| Dec 10, 2026 | **Mandarinni 3.0** | Bigger, more expressive 3D mandarin with new reactions (petting, boops, grumpy, yawns), clearer contrast and a new README with a banner |
-| Dec 9, 2026 | **Mandarinni 2.7.2** | New app icon: the mandarin as a 1930s rubber-hose cartoon character, on the app, the tray and the web app |
+| Dec 11, 2026 | **Echo 2.4** | Say your answer out loud and Echo checks it; decks show what's due and how well you know them; notes and PDFs become cards; exam dates; a floating dock; a minimal, high-contrast look |
+| Dec 11, 2026 | **Mandarinni** | The mascot's face now lives on the fruit's surface, with exact spring motion and new moods: wink, skeptic, shy, giggle, hum, and dozing off when left alone |
+| Dec 10, 2026 | **RainingMD 1.2** | New raindrop-cat brand, smaller installers, a preview that never slows typing, MIT licence, tests and CI |
+| Dec 10, 2026 | **Squirdle v2** | All 1025 Pokémon from Kanto to Paldea, a fair randomizer, a region hint and an HD Squirtle icon |
+| Dec 10, 2026 | **Mandarinni 3.0** | Bigger, more expressive 3D mandarin with new reactions (petting, boops, grumpy, yawns) and clearer contrast |
 | Dec 8, 2026 | **Echo for iPhone** | New native SwiftUI app: tap-to-flip daily card, a Home Screen widget with a streak, and decks you deal like playing cards |
-| Dec 8, 2026 | **Echo** | Built-in offline AI (Qwen3 1.7B), optional Claude, ChatGPT or Gemini keys, and a welcome setup for language and study mode |
 | Dec 7, 2026 | **Synvox 1.6.0** | A daily "Today" brief with safe-to-spend per day, a category ring, smart categories and installers for Windows, macOS and Linux |
-| Dec 6, 2026 | **Mandarinni 2.7** | VGM button that plays chill video game music mixes from my YouTube channel, and the web app is live on Vercel |
 | Dec 6, 2026 | **RainingMD 1.1.0** | Now on macOS and Linux too, with an installer for each system and a handwritten welcome screen |
-| Dec 6, 2026 | **Squirdle** | Tidepool redesign, Pokémon-only guesses from Kanto to Galar, and a layout that fits any phone |
-| Dec 4, 2026 | **Synvox 1.5.0** | Handwritten welcome over animated waves, and bills and income typed by hand in Personal finance |
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/echo-ghost-icon.png?v=1" width="72" alt="Echo icon">
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/echo-ghost-icon.png?v=2" width="72" alt="Echo icon">
       <h3><a href="https://github.com/lipezwx/Echo">Echo</a></h3>
       <b>Say something out loud, get it back as a flashcard, one a day</b><br><br>
-      • An AI agent listens: one card per topic you mention, or it finds, opens or deletes cards for you<br>
-      • Offline voice (Whisper) and a built-in offline AI (Qwen3 1.7B); Ollama, LM Studio, NVIDIA, Claude, ChatGPT or Gemini optional<br>
-      • Cards grouped into decks with living ghost mascots, in English, Portuguese or Spanish<br>
+      • Say your answer out loud and Echo checks it (right, close or not quite) and flags mix-ups in what you said<br>
+      • Decks as living playing cards: due today, how well you know each one, exam dates and one-deck study<br>
+      • Talk, type or drop your notes and PDFs: one card per topic, written by a built-in offline AI (Qwen3 1.7B) with offline voice (Whisper)<br>
       • Installers for Windows, macOS and Linux, plus a native iPhone app with a Home Screen widget<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white"> <img src="https://img.shields.io/badge/Whisper-0A0A0A?style=flat-square"> <img src="https://img.shields.io/badge/Qwen3-615CED?style=flat-square">
     </td>
@@ -121,7 +120,7 @@ Seven public projects, each with its own repository, README and documented setup
       <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/mandarinni-icon.png?v=4" width="72" alt="Mandarinni icon">
       <h3><a href="https://github.com/lipezwx/Mandarinni">Mandarinni</a></h3>
       <b>A free pomodoro timer with a 3D buddy that keeps you company, for the web and the desktop</b><br><br>
-      • Glossy 3D mandarin with a 1930s cartoon face that reacts to everything you do: hover, pet, boop, stretch, focus and breaks<br>
+      • Glossy 3D mandarin with a 1930s cartoon face that reacts to everything you do, with a range of moods: winks, shy peeks, giggles, a raised brow<br>
       • Lofi radio and a VGM button with chill video game music mixes, with scrolling credits<br>
       • <a href="https://mandarinni.vercel.app/">Web app on Vercel</a>: no sign-up, installable and offline, a written intention per session<br>
       • Desktop app: drift-free C++ timer core (N-API), tray countdown, mini orb, global shortcuts<br><br>
@@ -130,22 +129,22 @@ Seven public projects, each with its own repository, README and documented setup
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/rainingmd-icon.png" width="72" alt="RainingMD icon">
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/rainingmd-icon.png?v=2" width="72" alt="RainingMD icon">
       <h3><a href="https://github.com/lipezwx/RainingMD">RainingMD</a></h3>
-      <b>A calm Markdown editor for Windows, macOS and Linux</b><br><br>
-      • One quiet column, with split or page preview, focus mode and a distraction-free window<br>
-      • Export to styled HTML or PDF; full keyboard shortcuts<br>
-      • Handwritten welcome and a warm cream-on-ink palette, light or dark<br>
-      • Installers for every system (.exe, .dmg, .deb, .tar.gz), no admin rights needed, and a <a href="https://raining-comp.vercel.app/">product site</a><br><br>
+      <b>A calm, native Markdown editor for Windows, macOS and Linux</b><br><br>
+      • One quiet column, with split or page preview, focus mode and a heading outline<br>
+      • Never loses a sentence: writing is saved a moment after you stop typing<br>
+      • Native Qt, no browser engine inside; HTML and PDF export; raindrop-cat brand in cream on ink<br>
+      • Installers for every system (.exe, .dmg, .deb, .tar.gz), MIT licence, pay what you want, and a <a href="https://raining-comp.vercel.app/">product site</a><br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white"> <img src="https://img.shields.io/badge/Cross--platform-5B78FF?style=flat-square">
     </td>
     <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/squirdle-icon.png" width="72" alt="Squirdle icon">
+      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/squirdle-icon.png?v=2" width="72" alt="Squirdle icon">
       <h3><a href="https://github.com/lipezwx/Squirdle">Squirdle</a></h3>
       <b>A Wordle-style game where every answer is a Pokémon</b><br><br>
+      • All 1025 Pokémon, Kanto to Paldea, with a fair randomizer and a region hint<br>
       • Daily challenge and unlimited mode, with stats, streaks and shareable results<br>
-      • Pokémon-only guesses from Kanto to Galar, with "did you mean" suggestions<br>
-      • Tidepool look and a board that resizes to fit any phone; installable to the home screen<br>
+      • Tidepool look and a board that fits any phone; installs to the home screen and works offline<br>
       • One self-contained file: vanilla JavaScript, no build step<br><br>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
     </td>
