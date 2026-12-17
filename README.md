@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/banner-2026-12b.svg" alt="Luiz Felipe S. Fernando: from the drawing board to production data. Echo, Synvox, Mandarinni, RainingMD, Squirdle and CacaoX" width="100%">
+<img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/banner-2026-12c.svg" alt="Luiz Felipe S. Fernando: from the drawing board to production data. Echo, Synvox, Mandarinni, RainingMD and Squirdle" width="100%">
 
 <br>
 
@@ -78,7 +78,7 @@ I like software that people actually install and use: desktop apps, dashboards a
 
 ## 🚀 Featured projects
 
-Seven public projects, each with its own repository, README and documented setup. Most ship real installers for Windows, macOS and Linux.
+Six public projects, each with its own repository, README and documented setup. Most ship real installers for Windows, macOS and Linux.
 
 ### 🆕 Latest updates
 
@@ -147,16 +147,6 @@ Seven public projects, each with its own repository, README and documented setup
       • Tidepool look and a board that fits any phone; installs to the home screen and works offline<br>
       • One self-contained file: vanilla JavaScript, no build step<br><br>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-    </td>
-    <td width="33%" valign="top">
-      <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/cacaox-icon.png" width="72" alt="CacaoX icon">
-      <h3><a href="https://github.com/lipezwx/CacaoX">CacaoX</a></h3>
-      <b>Inventory intelligence for food and ingredient operations</b><br><br>
-      • Turns the daily ERP stock export into a dashboard and a transfer plan in one command<br>
-      • Plan from three-day demand to safety stock to strategic fill, with FEFO batch picking and trip capacity<br>
-      • Every import archived in a local SQLite history, with a Database tab and a read-only SQL box<br>
-      • Runs on fictional sample data, so the repository is safe to share<br><br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"> <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white">
     </td>
   </tr>
 </table>
@@ -242,7 +232,7 @@ Three workplaces, one direction. Each apprenticeship moved me closer to where pr
 
 Sou o **Luiz Felipe**, tenho 19 anos e moro em Itapeva, MG. Comecei como Jovem Aprendiz em desenho técnico mecânico (Hutchinson) e eletromecânica (Bauducco). Hoje sou aprendiz de **Assistente de PCP na Barry Callebaut**, onde uso **SAP, Microsoft 365, Python e Power BI** para organizar o fluxo de materiais, gerir estoque e criar ferramentas de apoio à decisão.
 
-Cursando **Ciências Econômicas na USF (2026–2030)** e técnico em Desenvolvimento de Sistemas pelo SENAI. Desenvolvo projetos pessoais com instaladores para Windows, macOS e Linux: o Echo (flashcards por voz com IA offline, também com app nativo para iPhone), o Synvox (leitor de notas fiscais com IA e gestor financeiro para empresa ou pessoa física), o RainingMD (editor Markdown), o Mandarinni (timer pomodoro 3D para web e desktop, com núcleo em C++), o CacaoX (inteligência de estoque) e o Squirdle (jogo estilo Wordle com nomes de Pokémon), além de apps em C# para IoT e automação industrial. Estudo IA Generativa, nuvem e backend com Python.
+Cursando **Ciências Econômicas na USF (2026–2030)** e técnico em Desenvolvimento de Sistemas pelo SENAI. Desenvolvo projetos pessoais com instaladores para Windows, macOS e Linux: o Echo (flashcards por voz com IA offline, também com app nativo para iPhone), o Synvox (leitor de notas fiscais com IA e gestor financeiro para empresa ou pessoa física), o RainingMD (editor Markdown), o Mandarinni (timer pomodoro 3D para web e desktop, com núcleo em C++) e o Squirdle (jogo estilo Wordle com nomes de Pokémon), além de apps em C# para IoT e automação industrial. Estudo IA Generativa, nuvem e backend com Python.
 
 </details>
 
