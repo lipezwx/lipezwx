@@ -21,7 +21,7 @@ I'm **Luiz Felipe**, 19, from Itapeva, Minas Gerais. I started drafting parts fo
 
 I like software that people actually install and use: desktop apps, dashboards and document-processing tools that turn messy real-world data (invoices, stock exports, plain text) into decisions.
 
-- 🏭 **Now:** PCP (production planning and control) assistant apprentice at **Barry Callebaut**
+- 🏭 **Now:** Junior Materials Analyst at **Barry Callebaut**, after a year there as a PCP (production planning and control) apprentice
 - 🎓 **Studying:** Bachelor's in Economics at **Universidade São Francisco** (2026–2030)
 - 🤖 **Going deeper in:** Generative AI, on-device models, Python AI backends and document data extraction
 - 🌱 **Learning:** cloud fundamentals, SQL and DAX, and better software engineering habits
@@ -84,14 +84,14 @@ Six public projects, each with its own repository, README and documented setup. 
 
 | Date | Project | What changed |
 | --- | --- | --- |
-| Dec 11, 2026 | **Echo 2.4** | Say your answer out loud and Echo checks it; decks show what's due and how well you know them; notes and PDFs become cards; exam dates; a floating dock; a minimal, high-contrast look |
-| Dec 11, 2026 | **Mandarinni** | The mascot's face now lives on the fruit's surface, with exact spring motion and new moods: wink, skeptic, shy, giggle, hum, and dozing off when left alone |
-| Dec 10, 2026 | **RainingMD 1.2** | New raindrop-cat brand, smaller installers, a preview that never slows typing, MIT licence, tests and CI |
-| Dec 10, 2026 | **Squirdle v2** | All 1025 Pokémon from Kanto to Paldea, a fair randomizer, a region hint and an HD Squirtle icon |
-| Dec 10, 2026 | **Mandarinni 3.0** | Bigger, more expressive 3D mandarin with new reactions (petting, boops, grumpy, yawns) and clearer contrast |
-| Dec 8, 2026 | **Echo for iPhone** | New native SwiftUI app: tap-to-flip daily card, a Home Screen widget with a streak, and decks you deal like playing cards |
-| Dec 7, 2026 | **Synvox 1.6.0** | A daily "Today" brief with safe-to-spend per day, a category ring, smart categories and installers for Windows, macOS and Linux |
-| Dec 6, 2026 | **RainingMD 1.1.0** | Now on macOS and Linux too, with an installer for each system and a handwritten welcome screen |
+| Dec 30, 2026 | **RainingMD 1.4** | The Nexus: link notes with `[[` and see how they connect, in 3D. The open note lands in the water with the cat in it, and each ring is one link further away. Plus a three-step guide and a top bar you choose |
+| Dec 17, 2026 | **Echo 3.0** | A daily habit: streaks, freezes, XP, goals, achievements and outfits for the ghost. Rebuilt for speed, with search 13× faster on 2,000 cards |
+| Dec 15, 2026 | **Synvox 2.2** | Maximise, resize from any edge, and a window that remembers its size and place |
+| Dec 15, 2026 | **Squirdle v3** | English, Português and Español, a *Who's that Pokémon?* silhouette hint, pick your generations, and Pokémon music |
+| Dec 14, 2026 | **RainingMD 1.3** | New bundled type and icons, a floating toolbar when maximised, and ==highlight== |
+| Dec 14, 2026 | **Synvox 2.0 and 2.1** | The whole app in Portuguese or English, AI readings proven by barcodes and check digits, a day-by-day view of the month, and one suggestion a day |
+| Dec 11, 2026 | **Echo 2.4** | Say your answer out loud and Echo checks it; notes and PDFs become cards; exam dates |
+| Dec 11, 2026 | **Mandarinni 3.0** | The mascot's face lives on the fruit's surface, with exact spring motion and new moods |
 
 <table>
   <tr>
@@ -100,6 +100,7 @@ Six public projects, each with its own repository, README and documented setup. 
       <h3><a href="https://github.com/lipezwx/Echo">Echo</a></h3>
       <b>Say something out loud, get it back as a flashcard, one a day</b><br><br>
       • Say your answer out loud and Echo checks it (right, close or not quite) and flags mix-ups in what you said<br>
+      • A daily habit: streaks with freezes, XP, goals and 18 achievements, one card a day<br>
       • Decks as living playing cards: due today, how well you know each one, exam dates and one-deck study<br>
       • Talk, type or drop your notes and PDFs: one card per topic, written by a built-in offline AI (Qwen3 1.7B) with offline voice (Whisper)<br>
       • Installers for Windows, macOS and Linux, plus a native iPhone app with a Home Screen widget<br><br>
@@ -109,10 +110,10 @@ Six public projects, each with its own repository, README and documented setup. 
       <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/synvox-icon.png" width="72" alt="Synvox icon">
       <h3><a href="https://github.com/lipezwx/SynvoX">Synvox</a></h3>
       <b>Invoice reader and finance manager for companies and households</b><br><br>
-      • A vision AI reads invoice PDFs and scans (NVIDIA NIM, OpenRouter or offline Ollama), with OCR as a fallback<br>
-      • Company or Personal books in local SQLite: bills from scanned invoices, income, balance and a month-end forecast<br>
-      • "Today" brief with safe-to-spend per day, a category ring and smart categories for Brazilian bills<br>
-      • Reads NF-e, CT-e and NFS-e, validates the 44-digit access key, exports to the <i>Contas a Pagar</i> XLSX model<br>
+      • A vision AI reads invoices and boletos (NVIDIA NIM, OpenRouter or offline Ollama); barcodes, PIX codes and check digits prove what it read<br>
+      • Company or Personal books in local SQLite: bills, income and the balance after each one, for the rest of the month<br>
+      • Safe-to-spend per day, monthly limits per category and one suggestion a day<br>
+      • Portuguese or English; reads NF-e, CT-e and NFS-e with taxes and installments; exports to the <i>Contas a Pagar</i> XLSX model<br>
       • Installers for all three systems, built and self-tested in CI<br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Vision%20AI-76B900?style=flat-square&logo=nvidia&logoColor=white"> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
     </td>
@@ -131,8 +132,9 @@ Six public projects, each with its own repository, README and documented setup. 
     <td width="33%" valign="top">
       <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/rainingmd-icon.png?v=2" width="72" alt="RainingMD icon">
       <h3><a href="https://github.com/lipezwx/RainingMD">RainingMD</a></h3>
-      <b>A calm, native Markdown editor for Windows, macOS and Linux</b><br><br>
-      • One quiet column, with split or page preview, focus mode and a heading outline<br>
+      <b>A calm, native Markdown editor that shows how your notes connect</b><br><br>
+      • The Nexus: type <code>[[</code> to link notes, then see them in 3D as drops on rings of water, by distance from the one you are in<br>
+      • One quiet column, with split or page preview, focus mode, highlights and a heading outline<br>
       • Never loses a sentence: writing is saved a moment after you stop typing<br>
       • Native Qt, no browser engine inside; HTML and PDF export; raindrop-cat brand in cream on ink<br>
       • Installers for every system (.exe, .dmg, .deb, .tar.gz), MIT licence, pay what you want, and a <a href="https://raining-comp.vercel.app/">product site</a><br><br>
@@ -142,8 +144,9 @@ Six public projects, each with its own repository, README and documented setup. 
       <img src="https://raw.githubusercontent.com/lipezwx/lipezwx/main/assets/squirdle-icon.png?v=2" width="72" alt="Squirdle icon">
       <h3><a href="https://github.com/lipezwx/Squirdle">Squirdle</a></h3>
       <b>A Wordle-style game where every answer is a Pokémon</b><br><br>
-      • All 1025 Pokémon, Kanto to Paldea, with a fair randomizer and a region hint<br>
-      • Daily challenge and unlimited mode, with stats, streaks and shareable results<br>
+      • All 1025 Pokémon, Kanto to Paldea, with a fair randomizer and region and silhouette hints<br>
+      • Daily challenge, and an unlimited mode where you pick the generations; stats, streaks and shareable results<br>
+      • English, Português and Español<br>
       • Tidepool look and a board that fits any phone; installs to the home screen and works offline<br>
       • One self-contained file: vanilla JavaScript, no build step<br><br>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
@@ -167,11 +170,12 @@ Six public projects, each with its own repository, README and documented setup. 
 
 ## 🧭 Career path
 
-Three workplaces, one direction. Each apprenticeship moved me closer to where production meets data.
+Three workplaces, one direction. Each apprenticeship moved me closer to where production meets data, and the last one became a job.
 
 | Period | Company | Role | What I did |
 | --- | --- | --- | --- |
-| **2026** | **Barry Callebaut** | PCP assistant apprentice | Support the team's administrative routines with SAP, Microsoft 365, Python and Power BI; organise the flow of materials and manage stock. I turn SAP stock and production data into Python and Power BI tools that support daily decisions on the factory floor. |
+| **Since Dec 2026** | **Barry Callebaut** | Junior Materials Analyst | Hired after a year as an apprentice in the same company. |
+| **2026** | **Barry Callebaut** | PCP assistant apprentice | Supported the team's administrative routines with SAP, Microsoft 365, Python and Power BI; organised the flow of materials and managed stock. Turned SAP stock and production data into Python and Power BI tools that support daily decisions on the factory floor. |
 | **2024–2025** | **Bauducco** | Young apprentice, electromechanics | Learned the principles of electronics and mechanics, and solved real demands from the local industry. |
 | **2023–2024** | **Hutchinson** | Young apprentice, mechanical technical drawing | Made industrial drawings by hand and in CAD software, and solved real demands from the local industry. |
 
@@ -230,9 +234,9 @@ Three workplaces, one direction. Each apprenticeship moved me closer to where pr
 
 <br>
 
-Sou o **Luiz Felipe**, tenho 19 anos e moro em Itapeva, MG. Comecei como Jovem Aprendiz em desenho técnico mecânico (Hutchinson) e eletromecânica (Bauducco). Hoje sou aprendiz de **Assistente de PCP na Barry Callebaut**, onde uso **SAP, Microsoft 365, Python e Power BI** para organizar o fluxo de materiais, gerir estoque e criar ferramentas de apoio à decisão.
+Sou o **Luiz Felipe**, tenho 19 anos e moro em Itapeva, MG. Comecei como Jovem Aprendiz em desenho técnico mecânico (Hutchinson) e eletromecânica (Bauducco). Depois de um ano como aprendiz de PCP na **Barry Callebaut**, usando **SAP, Microsoft 365, Python e Power BI** para organizar o fluxo de materiais, gerir estoque e criar ferramentas de apoio à decisão, hoje sou **Analista de Materiais Jr.** na mesma empresa.
 
-Cursando **Ciências Econômicas na USF (2026–2030)** e técnico em Desenvolvimento de Sistemas pelo SENAI. Desenvolvo projetos pessoais com instaladores para Windows, macOS e Linux: o Echo (flashcards por voz com IA offline, também com app nativo para iPhone), o Synvox (leitor de notas fiscais com IA e gestor financeiro para empresa ou pessoa física), o RainingMD (editor Markdown), o Mandarinni (timer pomodoro 3D para web e desktop, com núcleo em C++) e o Squirdle (jogo estilo Wordle com nomes de Pokémon), além de apps em C# para IoT e automação industrial. Estudo IA Generativa, nuvem e backend com Python.
+Cursando **Ciências Econômicas na USF (2026–2030)** e técnico em Desenvolvimento de Sistemas pelo SENAI. Desenvolvo projetos pessoais com instaladores para Windows, macOS e Linux: o Echo (flashcards por voz com IA offline, também com app nativo para iPhone), o Synvox (leitor de notas fiscais com IA e gestor financeiro para empresa ou pessoa física), o RainingMD (editor Markdown que mostra como suas notas se conectam), o Mandarinni (timer pomodoro 3D para web e desktop, com núcleo em C++) e o Squirdle (jogo estilo Wordle com nomes de Pokémon), além de apps em C# para IoT e automação industrial. Estudo IA Generativa, nuvem e backend com Python.
 
 </details>
 
